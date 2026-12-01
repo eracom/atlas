@@ -139,7 +139,7 @@
                   <a href="{{ unCours.url | relative_url }}" class="no-link" data-link="{{ unCours.url | relative_url }}">{{ unCours.title }}</a>
                   <div class="cours-infos">
                     {% if sem_uniques.size == 1 %}<span class="semestre">{{ sem_uniques[0] }}</span>{% elsif sem_uniques.size > 1 %}<span class="semestre" title="Semestre selon le cursus">{{ sem_detail | join: " · " }}</span>{% endif %}
-                    {% if item.last %}<span class="p-cours">{{ item.last }}&nbsp;p.</span>{% endif %}
+                    {% if item.last %}<span class="p-cours admin-visible">{{ item.last }}&nbsp;p.</span>{% endif %}
                   </div>
                 </li>
                       {% endif %}

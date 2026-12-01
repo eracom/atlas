@@ -115,7 +115,7 @@
               {% if obj.description %}<button type="button" class="toggle" aria-expanded="true"><span class="chevron" aria-hidden="true"></span>{% else %}<span class="toggle-vide">{% endif %}<span class="id">{{ cle }}</span>
                 <span class="titre">{{ obj.titre }}</span>
                 {% if obj.taxonomie %}<span class="taxonomie" title="Niveau de la taxonomie de Bloom">{{ obj.taxonomie }}</span>{% endif %}{% if obj.description %}</button>{% else %}</span>{% endif %}
-              <span class="p-obj">{{ key.last }}&nbsp;p.</span>
+              <span class="p-obj admin-visible">{{ key.last }}&nbsp;p.</span>
             </div>
             {% if obj.description %}<div class="desc desc-inline">{{ obj.description | markdownify }}</div>{% endif %}
           </li>
@@ -123,7 +123,7 @@
           <li class="obj-cours" data-comp="{{ cle }}">
             <div class="obj-ligne">
               <span class="toggle-vide"><span class="id">{{ cle }}</span>{% if compArray[cle] %} <span class="titre">{{ compArray[cle] }}</span>{% endif %}</span>
-              <span class="p-obj">{{ key.last }}&nbsp;p.</span>
+              <span class="p-obj admin-visible">{{ key.last }}&nbsp;p.</span>
             </div>
           </li>
             {% endif %}
