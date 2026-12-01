@@ -15,6 +15,12 @@
   .edit-link {
     display: none;
   }
+
+  /* Éléments réservés à la vue admin (ex. périodes par objectif) :
+     masqués sauf si <html> porte la classe .vue-admin (ajoutée plus bas). */
+  html:not(.vue-admin) .admin-visible {
+    display: none;
+  }
 </style>
 
 <script>
@@ -75,6 +81,9 @@
     showItems("profs-visible", "block");
     showItems("profs-visible-cell", "table-cell");
 
+    // éléments .admin-visible (CSS : html.vue-admin)
+    document.documentElement.classList.add("vue-admin");
+
     // lien édition .edit-link
     showItems("edit-link", "block");
 
@@ -99,3 +108,6 @@
   }
 
 </script>
+
+{% comment %} Cadenas : saisie d'un code d'accès, ajoute ?vue=… à l'adresse {% endcomment %}
+<script src="{{ '/assets/js/acces.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
